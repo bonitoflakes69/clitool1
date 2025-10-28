@@ -1,0 +1,9 @@
+[package]
+name = "clitool1"
+version = "0.1.0"
+edition = "2024"
+default-run = "clitool1"
+[dependencies]
+clap = { version = "4.5.40", features = ["derive"] }
+pulldown-cmark = "0.13.0"
+maud = "0.27.0"
